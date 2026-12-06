@@ -49,16 +49,16 @@ Functional analysis, Fourier analysis, and harmonic analysis, with a focus on in
 @media(max-width:600px){.ta-list li{grid-template-columns:8.8em 1fr}.ta-list em{grid-column:2;text-align:left;font-size:.88em}.ta-list li{row-gap:0}}
 </style>
 <ul class="ta-list">
-<li><span>Odd Semester 2026</span><span>IC-112: Calculus</span><em>Teaching Assistant</em></li>
-<li><span>Even Semester 2026</span><span>IC-252: Probability and Statistics</span><em>Teaching Assistant</em></li>
-<li><span>Odd Semester 2025</span><span>IC-114: Linear Algebra</span><em>Teaching Assistant</em></li>
-<li><span>Even Semester 2025</span><span>MA-528: Measure Theory and Integration</span><em>Teaching Assistant</em></li>
-<li><span>Odd Semester 2024</span><span>MA-511: Real Analysis</span><em>Teaching Assistant</em></li>
-<li><span>Even Semester 2024</span><span>IC-252: Probability and Statistics</span><em>Teaching Assistant</em></li>
-<li><span>Odd Semester 2023</span><span>MA-511: Real Analysis</span><em>Teaching Assistant</em></li>
-<li><span>Even Semester 2023</span><span>MA-528: Measure Theory and Integration</span><em>Teaching Assistant</em></li>
 <li><span>Odd Semester 2022</span><span>IC-113: Complex Variables and Vector Calculus</span><em>Teaching Assistant</em></li>
 <li><span>Even Semester 2022</span><span>IC-114: Linear Algebra</span><em>Teaching Assistant</em></li>
+<li><span>Odd Semester 2023</span><span>MA-511: Real Analysis</span><em>Teaching Assistant</em></li>
+<li><span>Even Semester 2023</span><span>MA-528: Measure Theory and Integration</span><em>Teaching Assistant</em></li>
+<li><span>Odd Semester 2024</span><span>MA-511: Real Analysis</span><em>Teaching Assistant</em></li>
+<li><span>Even Semester 2024</span><span>IC-252: Probability and Statistics</span><em>Teaching Assistant</em></li>
+<li><span>Odd Semester 2025</span><span>IC-114: Linear Algebra</span><em>Teaching Assistant</em></li>
+<li><span>Even Semester 2025</span><span>MA-528: Measure Theory and Integration</span><em>Teaching Assistant</em></li>
+<li><span>Odd Semester 2026</span><span>IC-112: Calculus</span><em>Teaching Assistant</em></li>
+<li><span>Even Semester 2026</span><span>IC-252: Probability and Statistics</span><em>Teaching Assistant</em></li>
 </ul>
 
 ## Awards and Achievements
