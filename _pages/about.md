@@ -17,16 +17,20 @@ I completed my M.Sc. at the University of Delhi and my B.Sc. at the University o
 
 My work includes the study of Hardy–Littlewood maximal operators, generalized Bessel–Riesz operators, and generalized fractional integral operators in the Dunkl setting.
 
+I am also exploring connections between Dunkl theory, probability, and stochastic processes. I am particularly interested in how the Dunkl heat kernel describes the transition probabilities of a Dunkl process.
+
 [Publications](/publications/) · [Teaching](/teaching/) · [Curriculum vitae](/cv/)
 
 ---
 
 ## News
 
+* **November 2026:** I gave my second Ph.D. open seminar at IIT Mandi on **13 November 2026**.
 * **October 2026:** I gave my first Ph.D. open seminar at IIT Mandi on **9 October 2026**, based on our work on Hardy–Littlewood maximal, generalized Bessel–Riesz, and generalized fractional integral operators in the Dunkl setting.
 * **June 2026:** Our preprint **Hausdorff operators and fractional Hausdorff operators in the Dunkl setting**, joint with Saswata Adhikari, is available on arXiv. [Paper](https://arxiv.org/abs/2606.16197)
 * **November 2025:** Our paper **Hardy-Littlewood maximal, generalized Bessel-Riesz and generalized fractional integral operators in generalized Morrey and BMO<sub>ϕ</sub> spaces associated with Dunkl operator on the real line**, joint with Saswata Adhikari, was published online in *Fractional Calculus and Applied Analysis* on **24 November 2025**. [Journal article](https://doi.org/10.1007/s13540-025-00469-3)
 * **April 2025:** Our preprint **On the Boundedness of Generalized Fractional Integral Operators in Morrey Spaces and Campanato Spaces associated with the Dunkl Operator on the Real Line**, joint with Saswata Adhikari, is available on arXiv. [Paper](https://arxiv.org/abs/2504.17241)
+* **February 2024:** I presented **Fourier Transform and Applications** at the National Mathematics Day celebration at IIT Mandi on **10 February 2024**.
 
 ---
 
