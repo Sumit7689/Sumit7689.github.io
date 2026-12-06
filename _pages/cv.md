@@ -108,3 +108,6 @@ Motivated to learn new ideas, with an interest in leadership and collaborative w
 
 School of Mathematical and Statistical Sciences, Indian Institute of Technology Mandi, India.  
 Email: [d22035@students.iitmandi.ac.in](mailto:d22035@students.iitmandi.ac.in)
+
+
+Personal email: [sumitparashar7689@gmail.com](mailto:sumitparashar7689@gmail.com)
