@@ -32,6 +32,14 @@ Functional analysis, Fourier analysis, and harmonic analysis, with a focus on in
 * **Sumit Parashar and Saswata Adhikari.** On the Boundedness of Generalized Fractional Integral Operators in Morrey Spaces and Campanato Spaces associated with the Dunkl Operator on the Real Line. arXiv:2504.17241 (2025).  
   [arXiv](https://arxiv.org/abs/2504.17241)
 
+## Conference Presentations
+
+* **Hardy-Littlewood maximal, generalized Bessel-Riesz and generalized fractional integral operators in generalized Morrey and BMO<sub>ϕ</sub> spaces associated with Dunkl operator on the real line.**  
+  *Young Mathematicians in Operator Algebra*, Indian Statistical Institute, Delhi, 12–18 April 2026.
+
+* **On the boundedness of generalized fractional integral operators in Morrey spaces and Campanato spaces associated with the Dunkl operator on the real line.**  
+  *National Conference on Mathematical Analysis and Applications (NCMAA-2025)*, Indian Institute of Technology (Indian School of Mines), Dhanbad, 4–6 September 2025.
+
 ## Teaching Experience
 
 <style>
