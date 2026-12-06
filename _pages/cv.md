@@ -20,6 +20,8 @@ redirect_from:
 
 Functional analysis, Fourier analysis, and harmonic analysis, with a focus on integral operators in the Dunkl setting and their boundedness on Morrey, BMO, and Campanato spaces.
 
+Probability and stochastic processes in the Dunkl setting, with a particular interest in Dunkl processes and their transition kernels.
+
 ## Journal Publications
 
 * **Sumit Parashar and Saswata Adhikari.** Hardy-Littlewood maximal, generalized Bessel-Riesz and generalized fractional integral operators in generalized Morrey and BMO<sub>ϕ</sub> spaces associated with Dunkl operator on the real line. *Fractional Calculus and Applied Analysis*, **29**, 215–258 (2026). Published online: 24 November 2025.  
@@ -39,6 +41,9 @@ Functional analysis, Fourier analysis, and harmonic analysis, with a focus on in
 
 * **On the boundedness of generalized fractional integral operators in Morrey spaces and Campanato spaces associated with the Dunkl operator on the real line.**  
   *National Conference on Mathematical Analysis and Applications (NCMAA-2025)*, Indian Institute of Technology (Indian School of Mines), Dhanbad, 4–6 September 2025.
+
+* **Fourier Transform and Applications.**  
+  National Mathematics Day celebration, Indian Institute of Technology Mandi, 10 February 2024.
 
 ## Teaching Experience
 
