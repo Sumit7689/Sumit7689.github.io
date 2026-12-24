@@ -82,7 +82,6 @@ Probability and stochastic processes in the Dunkl setting, with a particular int
   Indian Institute of Technology Madras, India, 15–18 December 2026.
 * **Young Mathematicians in Operator Algebra.**  
   Indian Statistical Institute, Delhi, India, 12–18 April 2026.
-
 * **18th Discussion Meeting in Harmonic Analysis**, in honour of the centenary year of Harish Chandra.  
   Indian Institute of Technology Guwahati, India, 18–21 December 2023.
 * **NCM Workshop on Representation Theory and Harmonic Analysis.**  
