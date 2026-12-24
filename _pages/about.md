@@ -25,6 +25,8 @@ I am also exploring connections between Dunkl theory, probability, and stochasti
 
 ## News
 
+* **December 2026:** I attended **AHADS 2026** at IIT Madras (15–18 December 2026) and presented our paper, *Hardy-Littlewood maximal, generalized Bessel-Riesz and generalized fractional integral operators in generalized Morrey and BMO<sub>ϕ</sub> spaces associated with Dunkl operator on the real line*, on **16 December 2026**.
+
 * **November 2026:** I gave my second Ph.D. open seminar, *Hausdorff operators and Fractional Hausdorff operator in Dunkl Setting*, at IIT Mandi on **13 November 2026**.
 * **October 2026:** I gave my first Ph.D. open seminar at IIT Mandi on **9 October 2026**, based on our work on Hardy–Littlewood maximal, generalized Bessel–Riesz, and generalized fractional integral operators in the Dunkl setting.
 * **June 2026:** Our preprint **Hausdorff operators and fractional Hausdorff operators in the Dunkl setting**, joint with Saswata Adhikari, is available on arXiv. [Paper](https://arxiv.org/abs/2606.16197)
