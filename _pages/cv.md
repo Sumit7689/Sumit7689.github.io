@@ -37,7 +37,7 @@ Probability and stochastic processes in the Dunkl setting, with a particular int
 ## Conference Presentations
 
 * **Hardy-Littlewood maximal, generalized Bessel-Riesz and generalized fractional integral operators in generalized Morrey and BMO<sub>ϕ</sub> spaces associated with Dunkl operator on the real line.**  
-  *AHADS 2026*, Indian Institute of Technology Madras, 15–18 December 2026 (presented on 16 December 2026).
+    *International Conference on Applied Harmonic Analysis and Data Science (AHADS 2026)*, Indian Institute of Technology Madras, 15–18 December 2026.
 
 * **Hardy-Littlewood maximal, generalized Bessel-Riesz and generalized fractional integral operators in generalized Morrey and BMO<sub>ϕ</sub> spaces associated with Dunkl operator on the real line.**  
   *Young Mathematicians in Operator Algebra*, Indian Statistical Institute, Delhi, 12–18 April 2026.
@@ -78,7 +78,7 @@ Probability and stochastic processes in the Dunkl setting, with a particular int
 
 ## Workshops and Conferences Attended
 
-* **AHADS 2026.**  
+* **International Conference on Applied Harmonic Analysis and Data Science (AHADS 2026).**  
   Indian Institute of Technology Madras, India, 15–18 December 2026.
 
 * **18th Discussion Meeting in Harmonic Analysis**, in honour of the centenary year of Harish Chandra.  
